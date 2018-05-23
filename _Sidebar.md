@@ -1,4 +1,6 @@
 * [Getting Started](https://github.com/apigoid/Apigo-Android/wiki)
+  * [Download](https://github.com/apigoid/Apigo-Android/wiki#download)
+  * [Setup](https://github.com/apigoid/Apigo-Android/wiki#setup)
 * [Objects](https://github.com/apigoid/Apigo-Android/wiki/Object)
   * [Saving Objects](https://github.com/apigoid/Apigo-Android/wiki/Object#saving-objects)
   * [Retrieving Objects](https://github.com/apigoid/Apigo-Android/wiki/Object#retrieve-an-object)
