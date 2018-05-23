@@ -14,11 +14,11 @@ For example, let's say you set a Beacon parameters. A single `MesosferObject` co
 }
 ```
 
-Keys must be alphanumeric strings. Values can be Strings, Numbers, Dates, Booleans, or even Arrays and Objects - anything that can be JSON-encoded.
+Keys must be alphanumeric strings. Values can be `String`, `Number`, `Date`, `Boolean`, or even `Array` and `Object` - anything that can be JSON-encoded.
 
 ## Saving Objects
 
-Let’s say you want to save the Beacon described above to the Apigo Cloud. The interface is similar to a Map, plus the `saveInBackground` method:
+Let’s say you want to save the Beacon described above to the Apigo Cloud. The interface is similar to a `Map`, plus the `saveInBackground` method:
 
 ```java
 MesosferObject data = new MesosferObject("Beacon");
@@ -47,7 +47,7 @@ data.saveInBackground(new SaveCallback() {
 
 ## Retrieve an Object
 
-If you need to fetch a data with the latest data that is in the cloud, you can call the fetchAsync method like so:
+If you need to fetch a data with the latest data that is in the cloud, you can call the `fetchInBackground` method like so:
 
 ```java
 // create data from existing objecId
@@ -71,11 +71,11 @@ data.fetchInBackground(new GetCallback<MesosferObject>() {
 To get the values out of the `MesosferObject`, there’s a getX method for each data type:
 
 ```java
-    boolean isActive = data.getBoolean("isActive"); 
-    int major = data.getInt("major"); 
-    String name = data.getString("name"); 
-    int minor = data.getInt("minor"); 
-    String proximityUUID = data.getString("proximityUUID");
+boolean isActive = data.getBoolean("isActive"); 
+int major = data.getInt("major"); 
+String name = data.getString("name"); 
+int minor = data.getInt("minor"); 
+String proximityUUID = data.getString("proximityUUID");
 ```
 
 If you don’t know what type of data you’re getting out, you can call `get(key)`, but then you probably have to cast it right away anyways. In most situations you should use the typed accessors like `getString`.
@@ -142,7 +142,7 @@ So far we’ve used values with type `String`, `Integer`, `boolean`. Apigo also 
 You can nest `JSONObject` and `JSONArray` objects to store more structured data within a single `MesosferObject`. Overall, the following types are allowed for each field in your object:
 
 - String => `String`
-- Number => primitive numeric values such as `int`s, `double`s, `long`s, or `float`s
+- Number => primitive numeric values such as `int`, `double`, `long`, or `float`
 - Bool => `boolean`
 - Array => `JSONArray`
 - Object => `JSONObject`
@@ -164,7 +164,7 @@ JSONObject myObject = new JSONObject();
 myObject.put("number", myNumber);
 myObject.put("string", myString);
 
-ParseObject bigObject = new ParseObject("BigObject");
+MesosferObject bigObject = new MesosferObject("BigObject");
 bigObject.put("myNumber", myNumber);
 bigObject.put("myString", myString);
 bigObject.put("myDate", myDate);
