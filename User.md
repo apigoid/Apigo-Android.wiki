@@ -4,10 +4,10 @@ Apigo provide a specialized bucket User that automatically handles much of the f
 
 ## Signing Up
 
-The first thing your app will do is probably ask the user to register. The following code illustrates a typical sign up:
+The first thing your app will do is probably ask the user to sign up. The following code illustrates a typical sign up:
 
 ```java
-// create new instance of Mesosfer User
+// create new instance of User
 MesosferUser user = new MesosferUser();
 
 // set default field
@@ -38,13 +38,13 @@ user.signUpInBackground(new SignUpCallback() {
 }); 
 ```
 
-This call will `asynchronously` create a new user in your Mesosfer App. Before it starts, the call will checks to make sure that the `email` are unique. Also, it also securely hashes the `password` in the cloud using bcrypt. We never store passwords in plaintext, nor transmit passwords back to the client in plaintext.
+This call will `asynchronously` create a new user in your Apigo App. Before it starts, the call will checks to make sure that the `email` are unique. Also, it also securely hashes the `password` in the cloud using bcrypt. We never store passwords in plaintext, nor transmit passwords back to the client in plaintext.
 
 If a register isn’t successful, you should read the `MesosferException` that is returned. The most likely case is that the `email` has already been taken by another user. You should communicate this to your user clearly, and ask them to try a different `email`.
 
 ## Logging In
 
-After you allow users to register, you need be able to let them log in to their account in the future. To do this you can use several method for handling action in login process.
+After you allow users to sign up, you need be able to let them log in to their account in the future. To do this you can use several method for handling action in login process.
 
 After you allow users to register, you need be able to let them login to their account in the future. To do this, you can use the class method `logInInBackground`.
 
@@ -67,7 +67,7 @@ MesosferUser.logInInBackground("myUsername", "myPlainPassword", new LogInCallbac
 
 It would be bothersome if the user had to login every time they open your app. You can avoid this by using the cached `currentUser` object.
 
-Whenever you use any `register` or `login` methods, the user is cached on disk. You can treat this cache as a session, and automatically assume the user is logged in:
+Whenever you use any `signup` or `login` methods, the user is cached on disk. You can treat this cache as a session, and automatically assume the user is logged in:
 
 ```java
 MesosferUser user = MesosferUser.getCurrentUser();
