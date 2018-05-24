@@ -38,5 +38,7 @@
     * [Deleting Template](https://github.com/apigoid/Apigo-Android/wiki/MessagingTemplate#deleting-template)
     * [Querying Template](https://github.com/apigoid/Apigo-Android/wiki/MessagingTemplate#querying-template)
   * [Log](https://github.com/apigoid/Apigo-Android/wiki/MessagingLog)
+    * [Properties](https://github.com/apigoid/Apigo-Android/wiki/MessagingLog#properties)
+    * [Querying Log](https://github.com/apigoid/Apigo-Android/wiki/MessagingLog#querying-log)
   * [Send Message](https://github.com/apigoid/Apigo-Android/wiki/MessagingSendMessage)
   * [Error Handling](https://github.com/apigoid/Apigo-Android/wiki/MessagingError)
