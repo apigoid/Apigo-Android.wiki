@@ -32,7 +32,7 @@
     * [Deleting Recipient](https://github.com/apigoid/Apigo-Android/wiki/MessagingRecipient#deleting-recipient)
     * [Querying Recipient](https://github.com/apigoid/Apigo-Android/wiki/MessagingRecipient#querying-recipient)
   * [Template](https://github.com/apigoid/Apigo-Android/wiki/MessagingTemplate)
-    * [Properties](https://github.com/apigoid/Apigo-Android/wiki/MessagingRecipient#properties)
+    * [Properties](https://github.com/apigoid/Apigo-Android/wiki/MessagingTemplate#properties)
     * [Creating Template](https://github.com/apigoid/Apigo-Android/wiki/MessagingTemplate#creating-template)
     * [Updating Template](https://github.com/apigoid/Apigo-Android/wiki/MessagingTemplate#updating-template)
     * [Deleting Template](https://github.com/apigoid/Apigo-Android/wiki/MessagingTemplate#deleting-template)
