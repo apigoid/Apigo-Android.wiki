@@ -2,8 +2,8 @@
 
 History data of sending message (SMS, MMS, and USSD)is collected in this module. User can get all of this data or spesific by Message Type.
 
-## Properties (Readonly)
-
+## Properties
+All fields are readonly.
 * `transactionId` -> `String`, unique id that recive from third party of telco.
 * `sender` -> `String`, sender of message.
 * `recipient` -> `String`, recipient of message.
