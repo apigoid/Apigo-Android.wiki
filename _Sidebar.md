@@ -41,8 +41,6 @@
     * [Properties](https://github.com/apigoid/Apigo-Android/wiki/MessagingLog#properties)
     * [Querying Log](https://github.com/apigoid/Apigo-Android/wiki/MessagingLog#querying-logs)
   * [Send Message](https://github.com/apigoid/Apigo-Android/wiki/MessagingSendMessage#send-message)
-    * [Send Direct (Single)](https://github.com/apigoid/Apigo-Android/wiki/MessagingSendMessage#send-direct-single)
-    * [Send Broadcast](https://github.com/apigoid/Apigo-Android/wiki/MessagingSendMessage#send-broadcast)
     * [Send Template](https://github.com/apigoid/Apigo-Android/wiki/MessagingSendMessage#send-template)
     * [Send TemplateBroadcast](https://github.com/apigoid/Apigo-Android/wiki/MessagingSendMessage#send-template-broadcast)
   * [Error Handling](https://github.com/apigoid/Apigo-Android/wiki/MessagingError)
